@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="animated">
+            <a href="#" class="logo">portofolio.</a>
+            <button class="menu-toggle">
+    <i class="ri-menu-line"></i>
+</button>
+
+
+            <nav class="navbar">
+                <a href="#" class="active">Home</a>
+                <a href="#">About</a>
+                <a href="#">Portfolio</a>
+                <a href="#">Service</a>
+                <a href="#">Contact</a>
+            </nav>
+        </header>
+
+        <section class="home animated">
+            <div class="home-detils">
+                <h1>Walid Ali Mahmoud</h1>
+                <h2>Frontend Developer</h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur, voluptatem! Sit doloremque
+                    eligendi, quo rerum earum blanditiis totam iusto cum aliquid consequatur qui exercitationem aliquam
+                    debitis, natus vero? Vero culpa nulla debitis nesciunt accusamus enim recusandae ipsa corporis harum.
+                </p>
+
+                <div class="download-social">
+                    <a href="#" class="btn">Download CV</a>
+
+                    <div class="social-icons">
+                        <a href="#"><i class="ri-github-fill"></i></a>
+                        <a href="#"><i class="ri-linkedin-box-fill"></i></a>
+                        <a href="#"><i class="ri-twitter-fill"></i></a>
+                        <a href="#"><i class="ri-facebook-fill"></i></a>
+                        <a href="#"><i class="ri-mail-send-line"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="home-img">
+                <div class="imgbox">
+                    <img src="walid ali.png" alt="">
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+    const menuBtn = document.querySelector(".menu-toggle");
+    const navbar = document.querySelector(".navbar");
+
+    menuBtn.onclick = () => {
+        navbar.classList.toggle("show");
+    };
+
+    // Close menu when clicking a link
+    document.querySelectorAll(".navbar a").forEach(link => {
+        link.onclick = () => {
+            navbar.classList.remove("show");
+        };
+    });
+</script>
+
+</body>
+
+</html>
